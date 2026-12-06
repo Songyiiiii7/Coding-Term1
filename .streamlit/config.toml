@@ -1,0 +1,19 @@
+[server]
+address = "127.0.0.1"
+port = 8502
+runOnSave = true
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#E32636"
+backgroundColor = "#070708"
+secondaryBackgroundColor = "#1B1B20"
+textColor = "#F2EEEE"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
