@@ -1,0 +1,41 @@
+Silk
+Satin
+Velvet
+Cotton
+Linen
+Wool
+Brocade
+Embroidered fabric
+Lace
+Tulle
+Chiffon
+Felt
+Sequins
+Light wood
+Dark wood
+Painted wood
+Plywood
+Bamboo
+Steel
+Brushed aluminium
+Brass
+Bronze
+Copper
+Gold-colored metal
+Silver-colored metal
+Marble
+Limestone
+Granite
+Slate
+Concrete
+Plaster
+Brick
+Leather
+Paper
+Cardboard
+Ceramic
+Glass
+Translucent plastic
+Glossy plastic
+Rubber
+Lacquer
